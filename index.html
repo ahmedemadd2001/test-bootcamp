@@ -2,10 +2,37 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=devive-width, initial-scale=1.0" />
-    <title>CSS Z-Index</title>
-    <link rel="stylesheet" href="./style.css" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page - Cloudaffle Blog</title>
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./styles/variables" />
+    <link rel="stylesheet" href="./styles/style" />
+    <link
+      rel="stylesheet"
+      media="screen and (max-width: 980px)"
+      href="./styles/mopile"
+    />
   </head>
   <body>
+    <header class="header">
+      <div class="header-wrapper">
+        <img
+          class="logo"
+          src="./imges/cloudaffle-logo.png"
+          alt="website logo"
+        />
+        <nav class="navbar">
+          <ul class="nav-menu">
+            <li><a href="">Home</a></li>
+            <li><a href="">Blog</a></li>
+            <li><a href="">Single Post</a></li>
+            <li><a href="">Pages</a></li>
+            <li><a href="">contact</a></li>
+          </ul>
+        </nav> 
+        <span class="search-container"></span> 
+        <input type="text" placeholder="Search-input">
+      </div>
+    </header>
   </body>
 </html>
