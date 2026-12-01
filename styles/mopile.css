@@ -1,0 +1,22 @@
+.header-wrapper {
+  width: 100%;
+}
+.navbar {
+  display: none
+} 
+.hero-imge {
+  min-height: 250px;
+} 
+.hero-section {
+  position: static;
+} 
+.hero-description {
+  width: 80%; 
+  left: 10%; 
+  padding: 20px; 
+  top: 300px;
+}
+.hero-description h1 a { 
+  font-size: 1.5rem; 
+  line-height: 1.2rem;
+}
